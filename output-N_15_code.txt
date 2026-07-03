@@ -1,0 +1,76 @@
+============================================================
+RealQM N‑15 (3α + Triton) Pure Electromagnetic Engine
+============================================================
+RUNNING THE L-BFGS-B CODE
+
+           * * *
+
+Machine precision = 2.220D-16
+ N =           30     M =           10
+ This problem is unconstrained.
+
+At X0         0 variables are exactly at the bounds
+
+At iterate    0    f= -9.94222D+00    |proj g|=  2.36818D+00
+
+At iterate    1    f= -1.16155D+01    |proj g|=  3.84749D+00
+
+At iterate    2    f= -1.44332D+01    |proj g|=  8.50343D+00
+
+At iterate    3    f= -1.63121D+01    |proj g|=  7.25668D+00
+
+At iterate    4    f= -1.72840D+01    |proj g|=  2.52077D+00
+
+At iterate    5    f= -1.76891D+01    |proj g|=  5.48840D+00
+
+At iterate    6    f= -1.81059D+01    |proj g|=  8.15143D+00
+
+At iterate    7    f= -1.81856D+01    |proj g|=  1.05005D+01
+
+At iterate    8    f= -1.82888D+01    |proj g|=  1.67101D+01
+
+At iterate    9    f= -1.83228D+01    |proj g|=  1.75671D+01
+
+At iterate   10    f= -1.99496D+01    |proj g|=  4.86299D+01
+
+At iterate   11    f= -1.99935D+01    |proj g|=  5.04818D+01
+
+At iterate   12    f= -2.75334D+01    |proj g|=  7.00280D+02
+
+At iterate   13    f= -2.75428D+01    |proj g|=  7.38270D+02
+
+At iterate   14    f= -6.44713D+01    |proj g|=  5.28900D+01
+
+ Bad direction in the line search;
+   refresh the lbfgs memory and restart the iteration.
+
+           * * *
+
+Tit   = total number of iterations
+Tnf   = total number of function evaluations
+Tnint = total number of segments explored during Cauchy searches
+Skip  = number of BFGS updates skipped
+Nact  = number of active bounds at final generalized Cauchy point
+Projg = norm of the final projected gradient
+F     = final function value
+
+           * * *
+
+   N    Tit     Tnf  Tnint  Skip  Nact     Projg        F
+   30     15     82      2     0     0   5.289D+01  -6.447D+01
+  F =  -64.471323853204254
+
+ABNORMAL_TERMINATION_IN_LNSRCH
+
+ Line search cannot locate an adequate point after MAXLS
+  function and gradient evaluations.
+  Previous x, f and g restored.
+ Possible causes: 1 error in function or gradient evaluation;
+                  2 rounding error dominate computation.
+
+--- Execution Finished ---
+Maximised Magnetic Energy: 64.5119 MeV
+Predicted Binding (×7.8): 503.19 MeV
+Predicted Binding (×9.0): 580.61 MeV
+Experimental N‑15 binding: 115.49 MeV
+Execution time: 112.90 s

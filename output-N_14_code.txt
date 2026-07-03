@@ -1,0 +1,281 @@
+============================================================
+RealQM N‑14 (3α + Deuteron) Pure Electromagnetic Engine
+============================================================
+RUNNING THE L-BFGS-B CODE
+
+           * * *
+
+Machine precision = 2.220D-16
+ N =           28     M =           10
+ This problem is unconstrained.
+
+At X0         0 variables are exactly at the bounds
+
+At iterate    0    f=  1.55775D+00    |proj g|=  1.22585D+00
+
+At iterate    1    f= -6.38329D+00    |proj g|=  8.25238D-01
+
+At iterate    2    f= -6.39335D+00    |proj g|=  3.23318D+00
+
+At iterate    3    f= -7.69641D+00    |proj g|=  5.00876D+00
+
+At iterate    4    f= -8.96215D+00    |proj g|=  2.65025D+00
+
+At iterate    5    f= -1.27349D+01    |proj g|=  4.40712D+00
+
+At iterate    6    f= -1.40930D+01    |proj g|=  2.87482D+00
+
+At iterate    7    f= -1.44277D+01    |proj g|=  3.75993D+00
+
+At iterate    8    f= -1.54397D+01    |proj g|=  1.83863D+00
+
+At iterate    9    f= -1.56036D+01    |proj g|=  2.95455D+00
+
+At iterate   10    f= -1.60396D+01    |proj g|=  1.50195D+00
+
+At iterate   11    f= -1.63462D+01    |proj g|=  1.26520D+00
+
+At iterate   12    f= -1.67215D+01    |proj g|=  8.28657D-01
+
+At iterate   13    f= -1.72250D+01    |proj g|=  2.12971D+00
+
+At iterate   14    f= -1.77204D+01    |proj g|=  1.81135D+00
+
+At iterate   15    f= -1.80841D+01    |proj g|=  1.01450D+00
+
+At iterate   16    f= -1.82203D+01    |proj g|=  1.03029D+00
+
+At iterate   17    f= -1.82753D+01    |proj g|=  5.99810D-01
+
+At iterate   18    f= -1.83552D+01    |proj g|=  5.79396D-01
+
+At iterate   19    f= -1.84025D+01    |proj g|=  7.85825D-01
+
+At iterate   20    f= -1.85015D+01    |proj g|=  1.37433D+00
+
+At iterate   21    f= -1.89414D+01    |proj g|=  9.73623D+00
+
+At iterate   22    f= -1.92409D+01    |proj g|=  9.26317D+00
+
+At iterate   23    f= -1.93983D+01    |proj g|=  2.90834D+01
+
+At iterate   24    f= -1.95225D+01    |proj g|=  6.48632D+01
+
+At iterate   25    f= -1.95749D+01    |proj g|=  8.99368D+01
+
+At iterate   26    f= -2.04439D+01    |proj g|=  1.81641D+02
+
+At iterate   27    f= -2.42969D+01    |proj g|=  5.69666D+02
+
+At iterate   28    f= -2.47993D+01    |proj g|=  5.16119D+02
+
+At iterate   29    f= -2.67003D+01    |proj g|=  4.34605D+02
+
+At iterate   30    f= -2.70084D+01    |proj g|=  3.68458D+02
+
+At iterate   31    f= -2.93979D+01    |proj g|=  1.15461D+03
+
+At iterate   32    f= -3.91486D+01    |proj g|=  3.17497D+02
+
+At iterate   33    f= -4.04471D+01    |proj g|=  1.36136D+03
+
+At iterate   34    f= -4.33714D+01    |proj g|=  5.72459D+02
+
+At iterate   35    f= -4.44071D+01    |proj g|=  1.83401D+02
+
+At iterate   36    f= -4.46715D+01    |proj g|=  3.83582D+01
+
+At iterate   37    f= -4.46854D+01    |proj g|=  1.50557D+01
+
+At iterate   38    f= -4.46943D+01    |proj g|=  2.09281D+01
+
+At iterate   39    f= -4.47316D+01    |proj g|=  4.96927D+01
+
+At iterate   40    f= -4.47683D+01    |proj g|=  1.46536D+01
+
+At iterate   41    f= -4.47743D+01    |proj g|=  3.28803D+01
+
+At iterate   42    f= -4.47751D+01    |proj g|=  2.44768D+01
+
+At iterate   43    f= -4.47753D+01    |proj g|=  3.99330D+00
+
+At iterate   44    f= -4.47755D+01    |proj g|=  1.54892D+01
+
+At iterate   45    f= -4.47763D+01    |proj g|=  3.13387D+01
+
+At iterate   46    f= -4.47800D+01    |proj g|=  7.64544D+01
+
+At iterate   47    f= -4.47859D+01    |proj g|=  1.10961D+02
+
+At iterate   48    f= -4.47943D+01    |proj g|=  1.30996D+02
+
+At iterate   49    f= -4.47950D+01    |proj g|=  2.06964D+01
+
+At iterate   50    f= -4.47998D+01    |proj g|=  1.93897D+01
+
+At iterate   51    f= -4.48002D+01    |proj g|=  2.81341D+00
+
+At iterate   52    f= -4.48002D+01    |proj g|=  5.81560D+00
+
+At iterate   53    f= -4.48003D+01    |proj g|=  4.06342D+00
+
+At iterate   54    f= -4.48003D+01    |proj g|=  1.31274D+01
+
+At iterate   55    f= -4.48003D+01    |proj g|=  1.19684D+01
+
+At iterate   56    f= -4.48011D+01    |proj g|=  4.03877D+00
+
+At iterate   57    f= -4.48026D+01    |proj g|=  2.18918D+01
+
+At iterate   58    f= -4.48068D+01    |proj g|=  5.81290D+01
+
+At iterate   59    f= -4.48176D+01    |proj g|=  1.06910D+02
+
+At iterate   60    f= -4.48432D+01    |proj g|=  1.81396D+02
+
+At iterate   61    f= -4.48918D+01    |proj g|=  1.94881D+02
+
+At iterate   62    f= -4.48977D+01    |proj g|=  3.13908D+02
+
+At iterate   63    f= -4.49611D+01    |proj g|=  2.40239D+02
+
+At iterate   64    f= -4.50167D+01    |proj g|=  6.10617D+01
+
+At iterate   65    f= -4.50235D+01    |proj g|=  1.37073D+02
+
+At iterate   66    f= -4.50282D+01    |proj g|=  8.27617D+00
+
+At iterate   67    f= -4.50301D+01    |proj g|=  1.53921D+01
+
+At iterate   68    f= -4.50322D+01    |proj g|=  2.02049D+01
+
+At iterate   69    f= -4.50393D+01    |proj g|=  2.75751D+01
+
+At iterate   70    f= -4.50416D+01    |proj g|=  1.04641D+01
+
+At iterate   71    f= -4.50477D+01    |proj g|=  9.40427D+00
+
+At iterate   72    f= -4.50589D+01    |proj g|=  2.09379D+01
+
+At iterate   73    f= -4.50590D+01    |proj g|=  9.28611D+00
+
+At iterate   74    f= -4.50636D+01    |proj g|=  6.20455D+01
+
+At iterate   75    f= -4.50780D+01    |proj g|=  1.28571D+02
+
+At iterate   76    f= -4.51048D+01    |proj g|=  1.41299D+02
+
+At iterate   77    f= -4.51079D+01    |proj g|=  3.69777D+01
+
+At iterate   78    f= -4.51530D+01    |proj g|=  3.63051D+01
+
+At iterate   79    f= -4.51743D+01    |proj g|=  1.32321D+01
+
+At iterate   80    f= -4.52611D+01    |proj g|=  4.13810D+01
+
+At iterate   81    f= -4.52937D+01    |proj g|=  1.84461D+02
+
+At iterate   82    f= -4.53301D+01    |proj g|=  7.42154D+01
+
+At iterate   83    f= -4.54136D+01    |proj g|=  5.82658D+01
+
+At iterate   84    f= -4.54281D+01    |proj g|=  3.55614D+01
+
+At iterate   85    f= -4.54399D+01    |proj g|=  1.65931D+02
+
+At iterate   86    f= -4.54594D+01    |proj g|=  3.46748D+01
+
+At iterate   87    f= -4.54709D+01    |proj g|=  4.55627D+01
+
+At iterate   88    f= -4.54741D+01    |proj g|=  8.74283D+00
+
+At iterate   89    f= -4.54752D+01    |proj g|=  4.97781D+01
+
+At iterate   90    f= -4.54757D+01    |proj g|=  7.37260D+00
+
+At iterate   91    f= -4.54767D+01    |proj g|=  3.62078D+00
+
+At iterate   92    f= -4.54773D+01    |proj g|=  1.31031D+01
+
+At iterate   93    f= -4.54775D+01    |proj g|=  1.53076D+00
+
+At iterate   94    f= -4.54775D+01    |proj g|=  1.37848D+00
+
+At iterate   95    f= -4.54777D+01    |proj g|=  2.20116D+01
+
+At iterate   96    f= -4.54779D+01    |proj g|=  5.85348D+00
+
+At iterate   97    f= -4.54780D+01    |proj g|=  2.57827D+00
+
+At iterate   98    f= -4.54786D+01    |proj g|=  1.73645D+01
+
+At iterate   99    f= -4.54794D+01    |proj g|=  3.17648D+01
+
+At iterate  100    f= -4.54815D+01    |proj g|=  7.80817D+01
+
+At iterate  101    f= -4.54859D+01    |proj g|=  8.69735D+01
+
+At iterate  102    f= -4.54870D+01    |proj g|=  1.26904D+02
+
+At iterate  103    f= -4.54966D+01    |proj g|=  1.32847D+02
+
+At iterate  104    f= -4.54989D+01    |proj g|=  1.80438D+02
+
+At iterate  105    f= -4.55190D+01    |proj g|=  1.29023D+02
+
+At iterate  106    f= -4.55469D+01    |proj g|=  3.30220D+01
+
+At iterate  107    f= -4.55877D+01    |proj g|=  1.47047D+02
+
+At iterate  108    f= -4.56221D+01    |proj g|=  2.34167D+02
+
+At iterate  109    f= -4.56541D+01    |proj g|=  1.08375D+02
+
+At iterate  110    f= -4.56637D+01    |proj g|=  8.36443D+01
+
+At iterate  111    f= -4.56737D+01    |proj g|=  1.25719D+02
+
+At iterate  112    f= -4.56786D+01    |proj g|=  8.03633D+01
+
+At iterate  113    f= -4.56817D+01    |proj g|=  2.82636D+01
+
+At iterate  114    f= -4.56826D+01    |proj g|=  1.50435D+01
+
+At iterate  115    f= -4.56838D+01    |proj g|=  2.40894D+01
+
+At iterate  116    f= -4.56875D+01    |proj g|=  3.76834D+01
+
+At iterate  117    f= -4.56963D+01    |proj g|=  5.37327D+01
+
+At iterate  118    f= -4.57156D+01    |proj g|=  4.51889D+01
+
+At iterate  119    f= -4.57165D+01    |proj g|=  3.39905D+01
+
+At iterate  120    f= -4.57241D+01    |proj g|=  1.06361D+01
+
+           * * *
+
+Tit   = total number of iterations
+Tnf   = total number of function evaluations
+Tnint = total number of segments explored during Cauchy searches
+Skip  = number of BFGS updates skipped
+Nact  = number of active bounds at final generalized Cauchy point
+Projg = norm of the final projected gradient
+F     = final function value
+
+           * * *
+
+   N    Tit     Tnf  Tnint  Skip  Nact     Projg        F
+   28    120    168      1     0     0   1.064D+01  -4.572D+01
+  F =  -45.724102766960954
+
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT
+
+--- Execution Finished ---
+Maximised Magnetic Energy: 45.7241 MeV
+Predicted Binding (×7.8): 356.65 MeV
+Predicted Binding (×9.0): 411.52 MeV
+Experimental N‑14 binding: 104.66 MeV
+Execution time: 180.35 s
+
+Press ENTER to close...
